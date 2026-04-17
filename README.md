@@ -1,4 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Altaf Raza Portfolio
+
+Modern frontend-only personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion.
+
+## Stack
+
+- Next.js 16 + App Router
+- TypeScript
+- Tailwind CSS 4
+- Framer Motion
+- Lucide React
+
+## Features
+
+- Dark-first futuristic visual style with optional light mode
+- Smooth scrolling, section snapping, and sticky active navigation
+- Hero, About, Skills, Projects, Experience, Achievements, and Contact sections
+- Animated intro overlay, scroll progress indicator, and subtle cursor glow
+- Optimized local SVG project previews with `next/image`
+- Responsive mobile-first layout with accessible form controls and metadata
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+## Production Checks
+
+```bash
+npm run lint
+npm run build
+```
+
+## Content Notes
+
+- Contact links use the verified GitHub, LinkedIn, email, and phone details available in local resume/project files.
+- The contact form is frontend-only and opens the default email client with a prefilled message.
+
+## Project Structure
+
+```text
+src/
+  app/
+  components/
+    portfolio/
+    theme/
+  data/
+  lib/
+public/
+  projects/
+```
 
 ## Getting Started
 
